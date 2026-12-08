@@ -1,0 +1,179 @@
+{
+  "components": [
+    {
+      "designator": "J18",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "EXC_5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "AIN0_F"
+        },
+        {
+          "pin_number": "4",
+          "name": "4",
+          "signal_name": "AIN1_F"
+        }
+      ],
+      "value": "KF128-2.54-4P",
+      "part_uuid": "e2b52e96898243feb9ae815fb2df58b4"
+    },
+    {
+      "designator": "J19",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "AIN0_F"
+        },
+        {
+          "pin_number": "4",
+          "name": "4",
+          "signal_name": "AIN1_F"
+        }
+      ],
+      "value": "KF128-2.54-4P",
+      "part_uuid": "e2b52e96898243feb9ae815fb2df58b4",
+      "footprint_name": "CONN-TH_4P-P2.54_KF128-2.54-4P"
+    },
+    {
+      "designator": "J33",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "AIN2_F"
+        },
+        {
+          "pin_number": "4",
+          "name": "4",
+          "signal_name": "AIN3_F"
+        }
+      ],
+      "value": "KF128-2.54-4P",
+      "part_uuid": "e2b52e96898243feb9ae815fb2df58b4",
+      "footprint_name": "CONN-TH_4P-P2.54_KF128-2.54-4P"
+    },
+    {
+      "designator": "J34",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "AIN2_F"
+        },
+        {
+          "pin_number": "4",
+          "name": "4",
+          "signal_name": "AIN3_F"
+        }
+      ],
+      "value": "KF128-2.54-4P",
+      "part_uuid": "e2b52e96898243feb9ae815fb2df58b4",
+      "footprint_name": "CONN-TH_4P-P2.54_KF128-2.54-4P"
+    },
+    {
+      "designator": "J35",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "AIN2_F"
+        },
+        {
+          "pin_number": "4",
+          "name": "4",
+          "signal_name": "AIN3_F"
+        }
+      ],
+      "value": "KF128-2.54-4P",
+      "part_uuid": "e2b52e96898243feb9ae815fb2df58b4",
+      "footprint_name": "CONN-TH_4P-P2.54_KF128-2.54-4P"
+    },
+    {
+      "designator": "C85",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_SENSE"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "C86",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "48V_SENSE"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    }
+  ]
+}

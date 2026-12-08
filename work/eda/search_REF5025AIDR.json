@@ -1,0 +1,93 @@
+{
+  "components": [
+    {
+      "pins": [
+        {
+          "name": "DNC",
+          "pin_number": "1"
+        },
+        {
+          "name": "VIN",
+          "pin_number": "2"
+        },
+        {
+          "name": "TEMP",
+          "pin_number": "3"
+        },
+        {
+          "name": "GND",
+          "pin_number": "4"
+        },
+        {
+          "name": "TRIM/NR",
+          "pin_number": "5"
+        },
+        {
+          "name": "VOUT",
+          "pin_number": "6"
+        },
+        {
+          "name": "NC",
+          "pin_number": "7"
+        },
+        {
+          "name": "DNC",
+          "pin_number": "8"
+        }
+      ],
+      "price": 0,
+      "name": "REF5025AIDR",
+      "manufacturer": "Unknown",
+      "description": "输出类型:固定;工作电压:2.7V~18V;输出电压:2.5V;输出电流:10mA;精度:±0.1%;",
+      "part_uuid": "44f6f08dff664888856c53a77a7f1235",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/ref50.pdf",
+      "designatorPattern": "U?",
+      "footprintName": "soic-8_l4.9-w3.9-p1.27-ls6.0-bl"
+    },
+    {
+      "pins": [
+        {
+          "name": "NC",
+          "pin_number": "1"
+        },
+        {
+          "name": "VIN",
+          "pin_number": "2"
+        },
+        {
+          "name": "TEMP",
+          "pin_number": "3"
+        },
+        {
+          "name": "GND",
+          "pin_number": "4"
+        },
+        {
+          "name": "TRIM",
+          "pin_number": "5"
+        },
+        {
+          "name": "VOUT",
+          "pin_number": "6"
+        },
+        {
+          "name": "CAP",
+          "pin_number": "7"
+        },
+        {
+          "name": "SEL",
+          "pin_number": "8"
+        }
+      ],
+      "price": 0,
+      "name": "CM5102-SOPTA",
+      "manufacturer": "Unknown",
+      "description": "输出类型:固定;工作电压:4V~36V;输出电压:2.5V；3V;输出电流:10mA;精度:±0.02%;",
+      "part_uuid": "b3c1c73fa8ea44bc833488e055990e35",
+      "datasheet": "https://item.szlcsc.com/datasheet/CM5102-SOPTA/24100315.html",
+      "designatorPattern": "U?",
+      "footprintName": "soic-8_l4.9-w3.9-p1.27-ls6.2-bl"
+    }
+  ],
+  "bestComponent": null
+}

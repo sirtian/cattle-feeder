@@ -1,0 +1,4 @@
+const plan=[{"net": "IN1", "comp": "J6", "num": "1", "px": -6697.4, "py": -3084.9, "vx": -6637.4, "vy": -3084.9}, {"net": "IN1", "comp": "R44", "num": "1", "px": -6495.7, "py": -4127.3, "vx": -6495.7, "vy": -4067.3}, {"net": "OPTO_A1", "comp": "R44", "num": "2", "px": -6529.7, "py": -4127.3, "vx": -6505.349542839651, "vy": -4095.565866388351}, {"net": "OPTO_A1", "comp": "U21", "num": "1", "px": -6172, "py": -3141.5, "vx": -6172, "vy": -3081.5}];
+const made=[];
+for(const x of plan){made.push(await eda.pcb_PrimitiveLine.create(x.net,1,x.px,x.py,x.vx,x.vy,8,false));made.push(await eda.pcb_PrimitiveVia.create(x.net,x.vx,x.vy,12.2,24));}
+return made.filter(Boolean).length;

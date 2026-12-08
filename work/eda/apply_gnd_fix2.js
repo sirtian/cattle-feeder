@@ -1,0 +1,6 @@
+const tracks=[{"layer": 1, "x1": -6376.8, "y1": 3365.4, "x2": -6366.2, "y2": 3339.4, "target": "1eb2bf"}, {"layer": 2, "x1": -724.4, "y1": -2551, "x2": -367.1, "y2": -3198.5, "target": "e19a73"}, {"layer": 1, "x1": -768.7, "y1": -2581.2, "x2": -740.7, "y2": -2581.2}, {"layer": 2, "x1": -740.7, "y1": -2581.2, "x2": -367.1, "y2": -3198.5, "target": "e19a73"}, {"layer": 1, "x1": -6225.4, "y1": 3746, "x2": -6213.56668867126, "y2": 3771.376618037026}, {"layer": 2, "x1": -6213.56668867126, "y1": 3771.376618037026, "x2": -5670.1, "y2": 4302.4, "target": "e5f5e4"}, {"layer": 1, "x1": -6048.3, "y1": 3779.5, "x2": -6020.3, "y2": 3779.5}, {"layer": 1, "x1": -5200.8, "y1": 2246.5, "x2": -5318.8, "y2": 2246.5}, {"layer": 1, "x1": -6659.3, "y1": 4161.4, "x2": -5670.1, "y2": 4302.4, "target": "e5f5e4"}, {"layer": 1, "x1": -6626.2, "y1": 3779.5, "x2": -5670.1, "y2": 4302.4, "target": "e5f5e4"}];
+const vias=[{"x": -740.7, "y": -2581.2, "for": "e35"}, {"x": -6213.56668867126, "y": 3771.376618037026, "for": "J43_6"}];
+const made=[];
+for(const t of tracks){made.push(await eda.pcb_PrimitiveLine.create('GND', t.layer||1, t.x1, t.y1, t.x2, t.y2, 8, false));}
+for(const v of vias){made.push(await eda.pcb_PrimitiveVia.create('GND', v.x, v.y, 12.2, 24));}
+return {tracks:tracks.length, vias:vias.length, made:made.filter(Boolean).length};

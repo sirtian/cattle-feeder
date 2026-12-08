@@ -1,0 +1,308 @@
+{
+  "components": [
+    {
+      "designator": "U60",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "DNC",
+          "signal_name": ""
+        },
+        {
+          "pin_number": "2",
+          "name": "VIN",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "3",
+          "name": "TEMP",
+          "signal_name": ""
+        },
+        {
+          "pin_number": "4",
+          "name": "GND",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "5",
+          "name": "TRIM/NR",
+          "signal_name": ""
+        },
+        {
+          "pin_number": "6",
+          "name": "VOUT",
+          "signal_name": "VREF"
+        },
+        {
+          "pin_number": "7",
+          "name": "NC",
+          "signal_name": ""
+        },
+        {
+          "pin_number": "8",
+          "name": "DNC",
+          "signal_name": ""
+        }
+      ],
+      "value": "REF5025AIDR",
+      "part_uuid": "44f6f08dff664888856c53a77a7f1235",
+      "footprint_name": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
+    },
+    {
+      "designator": "C98",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "VREF"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "C101",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "VREF"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "C100",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "6V"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "C97",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "EXC_5V"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "U61",
+      "pins": [
+        {
+          "pin_number": "3",
+          "name": "INPUT",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "2",
+          "name": "COMMON",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "OUTPUT",
+          "signal_name": "6V"
+        }
+      ],
+      "value": "UA78L06ACPK",
+      "part_uuid": "b7c7150029dd4545813d8c5cdc75b018",
+      "footprint_name": "SOT-89-3_L4.5-W2.5-P1.50-LS4.2-BR"
+    },
+    {
+      "designator": "C99",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "6V"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint_name": "C0805"
+    },
+    {
+      "designator": "C96",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "EXC_5V"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint_name": "C0805"
+    },
+    {
+      "designator": "U62",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "OUT/A",
+          "signal_name": "OUTA"
+        },
+        {
+          "pin_number": "2",
+          "name": "-IN/A",
+          "signal_name": "FB"
+        },
+        {
+          "pin_number": "3",
+          "name": "+IN/A",
+          "signal_name": "VREF"
+        },
+        {
+          "pin_number": "4",
+          "name": "-VS",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "5",
+          "name": "+IN/B",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "6",
+          "name": "-IN/B",
+          "signal_name": "OUTB"
+        },
+        {
+          "pin_number": "7",
+          "name": "OUT/B",
+          "signal_name": "OUTB"
+        },
+        {
+          "pin_number": "8",
+          "name": "+VS",
+          "signal_name": "6V"
+        }
+      ],
+      "value": "OPA2197IDR",
+      "part_uuid": "73ea7c28baee41228d1f5f8876f0ce28",
+      "footprint_name": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
+    },
+    {
+      "designator": "Q2",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "BASEDRV"
+        },
+        {
+          "pin_number": "3",
+          "name": "3",
+          "signal_name": "6V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "EXC_5V"
+        }
+      ],
+      "value": "BC817-40,215",
+      "part_uuid": "e793bdaaa30443d1b4639dbd2034c207",
+      "footprint_name": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+    },
+    {
+      "designator": "R95",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "FB"
+        }
+      ],
+      "value": "10kΩ",
+      "part_uuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R96",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "EXC_5V"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "FB"
+        }
+      ],
+      "value": "10kΩ",
+      "part_uuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R97",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "BASEDRV"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "OUTA"
+        }
+      ],
+      "value": "1kΩ",
+      "part_uuid": "65abbad5fa864933b552e0f016ece0db",
+      "footprint_name": "R0402"
+    }
+  ]
+}

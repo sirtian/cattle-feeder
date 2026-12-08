@@ -1,0 +1,93 @@
+{
+  "components": [
+    {
+      "pins": [
+        {
+          "name": "OUT/A",
+          "pin_number": "1"
+        },
+        {
+          "name": "-IN/A",
+          "pin_number": "2"
+        },
+        {
+          "name": "+IN/A",
+          "pin_number": "3"
+        },
+        {
+          "name": "-VS",
+          "pin_number": "4"
+        },
+        {
+          "name": "+IN/B",
+          "pin_number": "5"
+        },
+        {
+          "name": "-IN/B",
+          "pin_number": "6"
+        },
+        {
+          "name": "OUT/B",
+          "pin_number": "7"
+        },
+        {
+          "name": "+VS",
+          "pin_number": "8"
+        }
+      ],
+      "price": 0,
+      "name": "OPA2197IDR",
+      "manufacturer": "Unknown",
+      "description": "放大器数:双路;输入失调电压(Vos):25uV;增益带宽积(GBW):10MHz;轨到轨:轨到轨输入,轨到轨输出;压摆率(SR):20V/us;输入偏置电流(Ib):5pA;",
+      "part_uuid": "73ea7c28baee41228d1f5f8876f0ce28",
+      "datasheet": "https://www.ti.com/cn/lit/ds/symlink/opa197.pdf",
+      "designatorPattern": "U?",
+      "footprintName": "soic-8_l4.9-w3.9-p1.27-ls6.0-bl"
+    },
+    {
+      "pins": [
+        {
+          "name": "OUTA",
+          "pin_number": "1"
+        },
+        {
+          "name": "INNA",
+          "pin_number": "2"
+        },
+        {
+          "name": "INPA",
+          "pin_number": "3"
+        },
+        {
+          "name": "GND",
+          "pin_number": "4"
+        },
+        {
+          "name": "INPB",
+          "pin_number": "5"
+        },
+        {
+          "name": "INNB",
+          "pin_number": "6"
+        },
+        {
+          "name": "OUTB",
+          "pin_number": "7"
+        },
+        {
+          "name": "VDD",
+          "pin_number": "8"
+        }
+      ],
+      "price": 0,
+      "name": "HT2171ARZ",
+      "manufacturer": "Unknown",
+      "description": "放大器数:1;轨到轨:轨到轨输入,轨到轨输出;增益带宽积(GBW):6MHz;输入失调电压(Vos):500uV;压摆率(SR):3.7V/us;输入偏置电流(Ib):1pA;",
+      "part_uuid": "b9512a151a4340c39f6a96bdfa5c02dd",
+      "datasheet": "https://item.szlcsc.com/datasheet/HT2171ARZ/3217437.html",
+      "designatorPattern": "U?",
+      "footprintName": "sop-8_l4.9-w3.9-p1.27-ls6.0-bl"
+    }
+  ],
+  "bestComponent": null
+}

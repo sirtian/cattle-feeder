@@ -1,0 +1,4 @@
+const plan=[{"net": "GND", "pad_comp": "J3", "pad_num": "A1B12", "layer": 1, "px": -3731.1, "py": -4244.9, "vx": -3595.1, "vy": -4244.9, "err": "e35"}, {"net": "GND", "pad_comp": "J43", "pad_num": "13", "layer": 1, "px": -6315.5, "py": -792.4, "vx": -6287.5, "vy": -792.4, "err": "e12053"}, {"net": "GND", "pad_comp": "J43", "pad_num": "12", "layer": 1, "px": -6697.4, "py": -825.5, "vx": -6669.4, "vy": -825.5, "err": "J43_12"}, {"net": "GND", "pad_comp": "C77", "pad_num": "2", "layer": 1, "px": 1362.4, "py": -290.6, "vx": 1362.4, "vy": -262.6, "err": "C77_2"}, {"net": "GND", "pad_comp": "U21", "pad_num": "3", "layer": 1, "px": -3044.2, "py": -1082.4, "vx": -3016.2, "vy": -1082.4, "err": "U21_3"}];
+const made=[];
+for(const p of plan){made.push(await eda.pcb_PrimitiveLine.create(p.net,p.layer,p.px,p.py,p.vx,p.vy,8,false));made.push(await eda.pcb_PrimitiveVia.create(p.net,p.vx,p.vy,12.2,24));}
+return made.filter(Boolean).length;

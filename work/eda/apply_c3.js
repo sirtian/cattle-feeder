@@ -1,0 +1,4 @@
+const segs=[{"net": "5V", "layer": 1, "x1": -3401.0, "y1": -3628.0, "x2": -3269.0, "y2": -3628.0}, {"net": "5V", "layer": 1, "x1": -3269.0, "y1": -3628.0, "x2": -3239.0, "y2": -3598.0}, {"net": "5V", "layer": 1, "x1": -3239.0, "y1": -3598.0, "x2": -3221.0, "y2": -3598.0}, {"net": "5V", "layer": 1, "x1": -3221.0, "y1": -3598.0, "x2": -3209.0, "y2": -3610.0}, {"net": "5V", "layer": 1, "x1": -3209.0, "y1": -3610.0, "x2": -3185.0, "y2": -3610.0}, {"net": "5V", "layer": 1, "x1": -3185.0, "y1": -3610.0, "x2": -3143.0, "y2": -3652.0}];
+const made=[];
+for(const s of segs){made.push(await eda.pcb_PrimitiveLine.create(s.net, s.layer, s.x1, s.y1, s.x2, s.y2, 10, false));}
+return made.filter(Boolean).length;
