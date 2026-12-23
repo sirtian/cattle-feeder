@@ -1,4 +1,4 @@
-// 单站投料状态机（失重法：粗料侧卸门 + 精料绞龙）
+// 单站投料状态机（时间法：粗料侧卸门 + 精料绞龙，按时长控制上料量）
 #pragma once
 
 #include <Arduino.h>
@@ -19,8 +19,8 @@ enum class FeedState : uint8_t {
 };
 
 struct Recipe {
-  float roughKg = cfg::DEFAULT_ROUGH_KG;
-  float fineKg = cfg::DEFAULT_FINE_KG;
+  uint32_t roughMs = cfg::DEFAULT_ROUGH_MS;  // 粗料上料时长（链板+侧带运行时间）
+  uint32_t fineMs = cfg::DEFAULT_FINE_MS;    // 精料上料时长（绞龙运行时间）
 };
 
 class Feeding {
@@ -39,8 +39,8 @@ class Feeding {
   FeedState state() const { return state_; }
   const char* stateName() const;
   uint8_t station() const { return station_; }
-  float doneRough() const { return doneRough_; }
-  float doneFine() const { return doneFine_; }
+  uint32_t doneRoughMs() const { return doneRoughMs_; }
+  uint32_t doneFineMs() const { return doneFineMs_; }
 
   // 粗料门开启时间（ms），用于定开度；上位可调
   void setDoorOpenMs(uint32_t ms) { doorOpenMs_ = ms; }
@@ -57,12 +57,8 @@ class Feeding {
   uint32_t stateSince_ = 0;
   uint32_t doorOpenMs_ = 1200;
 
-  float roughStart_ = 0.0f;
-  float fineStart_ = 0.0f;
-  float doneRough_ = 0.0f;
-  float doneFine_ = 0.0f;
-  float roughPreclose_ = cfg::ROUGH_PRECHECK_KG;
-  float finePreclose_ = cfg::FINE_PRECHECK_KG;
+  uint32_t doneRoughMs_ = 0;
+  uint32_t doneFineMs_ = 0;
   bool doorOpened_ = false;
 };
 

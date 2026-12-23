@@ -2,9 +2,7 @@
 
 #include "board_io.h"
 
-#include <math.h>
 #include "safety.h"
-#include "scale.h"
 #include "state.h"
 #include "vfd_bus.h"
 
@@ -12,8 +10,8 @@ Feeding g_feeding;
 
 void Feeding::begin() {
   for (uint8_t i = 0; i < cfg::MAX_STATIONS; ++i) {
-    recipes_[i].roughKg = cfg::DEFAULT_ROUGH_KG;
-    recipes_[i].fineKg = cfg::DEFAULT_FINE_KG;
+    recipes_[i].roughMs = cfg::DEFAULT_ROUGH_MS;
+    recipes_[i].fineMs = cfg::DEFAULT_FINE_MS;
   }
   state_ = FeedState::IDLE;
 }
@@ -42,18 +40,17 @@ void Feeding::abort() {
 bool Feeding::startStation(uint8_t station) {
   if (busy() || station >= cfg::MAX_STATIONS) return false;
   if (!g_safety.motionAllowed()) return false;
-  if (!g_scaleRough.valid() || !g_scaleFine.valid()) return false;
 
   station_ = station;
-  roughPreclose_ = cfg::ROUGH_PRECHECK_KG;
-  finePreclose_ = cfg::FINE_PRECHECK_KG;
   doorOpened_ = false;
-  doneRough_ = 0.0f;
-  doneFine_ = 0.0f;
+  doneRoughMs_ = 0;
+  doneFineMs_ = 0;
   g_state.mode = 2;
   g_state.station = station;
-  g_state.targetRoughKg = recipes_[station].roughKg;
-  g_state.targetFineKg = recipes_[station].fineKg;
+  g_state.targetRoughMs = recipes_[station].roughMs;
+  g_state.targetFineMs = recipes_[station].fineMs;
+  g_state.doneRoughMs = 0;
+  g_state.doneFineMs = 0;
   enter(FeedState::PRECHECK, millis());
   return true;
 }
@@ -65,8 +62,8 @@ void Feeding::enter(FeedState s, uint32_t now) {
 }
 
 void Feeding::finish(uint32_t now) {
-  g_state.doneRoughKg = doneRough_;
-  g_state.doneFineKg = doneFine_;
+  g_state.doneRoughMs = doneRoughMs_;
+  g_state.doneFineMs = doneFineMs_;
   g_state.mode = 0;
   enter(FeedState::DONE, now);
 }
@@ -85,12 +82,7 @@ void Feeding::update(uint32_t now) {
       break;
 
     case FeedState::PRECHECK: {
-      if (!g_scaleRough.stable() || !g_scaleFine.stable()) {
-        if (now - stateSince_ > 5000) fail("weight unstable");
-        break;
-      }
-      roughStart_ = g_scaleRough.kg();
-      fineStart_ = g_scaleFine.kg();
+      // 无称重模块：不再等待重量稳定，直接进入开门流程
       g_io.setRelay(pin::DoBit::RUN_ENABLE, true);
       g_io.brakeRelease(true);
       g_io.setRelay(pin::DoBit::BEACON, true);
@@ -116,23 +108,24 @@ void Feeding::update(uint32_t now) {
     }
 
     case FeedState::ROUGH_FEED: {
-      const float consumed = roughStart_ - g_scaleRough.kg();
-      if (consumed >= recipes_[station_].roughKg - roughPreclose_) {
-        g_io.doorDown();  // 关卡门
+      const uint32_t elapsed = now - stateSince_;
+      const uint32_t roughMs = recipes_[station_].roughMs;
+      if (elapsed >= roughMs) {
+        doneRoughMs_ = elapsed;
+        g_io.doorDown();  // 到时关卡门
         enter(FeedState::ROUGH_SETTLE, now);
-      } else if (now - stateSince_ > cfg::FEED_TIMEOUT_MS) {
+      } else if (elapsed > cfg::FEED_TIMEOUT_MS) {
         fail("rough timeout");
       }
       break;
     }
 
     case FeedState::ROUGH_SETTLE: {
-      // 关门后侧带空转清料，再统计实际量
+      // 关门后侧带空转清料，再切精料
       if (now - stateSince_ >= cfg::SIDE_CLEAN_MS && (g_io.doorLower() || !g_io.doorMoving())) {
         g_io.doorStop();
         g_io.setRelay(pin::DoBit::CHAIN, false);
         g_io.setRelay(pin::DoBit::SIDE_BELT, false);
-        doneRough_ = roughStart_ - g_scaleRough.kg();
         g_io.setRelay(pin::DoBit::AUGER, true);
         enter(FeedState::FINE_FEED, now);
       }
@@ -140,11 +133,13 @@ void Feeding::update(uint32_t now) {
     }
 
     case FeedState::FINE_FEED: {
-      const float consumed = fineStart_ - g_scaleFine.kg();
-      if (consumed >= recipes_[station_].fineKg - finePreclose_) {
+      const uint32_t elapsed = now - stateSince_;
+      const uint32_t fineMs = recipes_[station_].fineMs;
+      if (elapsed >= fineMs) {
+        doneFineMs_ = elapsed;
         g_io.setRelay(pin::DoBit::AUGER, false);
         enter(FeedState::CLEAN, now);
-      } else if (now - stateSince_ > cfg::FEED_TIMEOUT_MS) {
+      } else if (elapsed > cfg::FEED_TIMEOUT_MS) {
         fail("fine timeout");
       }
       break;
@@ -152,7 +147,6 @@ void Feeding::update(uint32_t now) {
 
     case FeedState::CLEAN: {
       if (now - stateSince_ >= cfg::AUGER_CLEAN_MS) {
-        doneFine_ = fineStart_ - g_scaleFine.kg();
         g_io.setRelay(pin::DoBit::BEACON, false);
         g_io.brakeRelease(false);
         g_io.setRelay(pin::DoBit::RUN_ENABLE, false);
@@ -168,8 +162,8 @@ void Feeding::update(uint32_t now) {
     }
   }
 
-  g_state.doneRoughKg = doneRough_;
-  g_state.doneFineKg = doneFine_;
+  g_state.doneRoughMs = doneRoughMs_;
+  g_state.doneFineMs = doneFineMs_;
 }
 
 const char* Feeding::stateName() const {

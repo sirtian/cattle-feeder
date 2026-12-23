@@ -1,0 +1,641 @@
+{
+  "checkpoint": "e7b26aff-7e16-4b53-9751-6ef9b6eedd70",
+  "result": [
+    {
+      "x": 0,
+      "y": 0,
+      "rot": 0,
+      "type": "sheet",
+      "comp": "Drawing-Symbol_A4",
+      "name": "",
+      "net": "",
+      "pins": []
+    },
+    {
+      "x": 835,
+      "y": 640,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 835,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "x": 770,
+      "y": 405,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 770,
+          "y": 405
+        }
+      ]
+    },
+    {
+      "x": 540,
+      "y": 625,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 540,
+          "y": 625
+        }
+      ]
+    },
+    {
+      "x": 700,
+      "y": 700,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 700,
+          "y": 700
+        }
+      ]
+    },
+    {
+      "x": -75,
+      "y": 580,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": -75,
+          "y": 580
+        }
+      ]
+    },
+    {
+      "x": 435,
+      "y": 545,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 435,
+          "y": 545
+        }
+      ]
+    },
+    {
+      "x": 210,
+      "y": 525,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 210,
+          "y": 525
+        }
+      ]
+    },
+    {
+      "x": 880,
+      "y": 550,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 880,
+          "y": 550
+        }
+      ]
+    },
+    {
+      "x": 1205,
+      "y": 580,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 1205,
+          "y": 580
+        }
+      ]
+    },
+    {
+      "x": 900,
+      "y": 335,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 900,
+          "y": 335
+        }
+      ]
+    },
+    {
+      "x": 645,
+      "y": 555,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 645,
+          "y": 555
+        }
+      ]
+    },
+    {
+      "x": -65,
+      "y": 400,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": -65,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "x": 265,
+      "y": 415,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 265,
+          "y": 415
+        }
+      ]
+    },
+    {
+      "x": -100,
+      "y": 140,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": -100,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "x": 35,
+      "y": 140,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 35,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "x": 720,
+      "y": 555,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 720,
+          "y": 555
+        }
+      ]
+    },
+    {
+      "x": 780,
+      "y": 555,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 780,
+          "y": 555
+        }
+      ]
+    },
+    {
+      "x": 915,
+      "y": 735,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_TX",
+      "net": "BMS_TX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 915,
+          "y": 735
+        }
+      ]
+    },
+    {
+      "x": 885,
+      "y": 680,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_RX",
+      "net": "BMS_RX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 885,
+          "y": 680
+        }
+      ]
+    },
+    {
+      "x": 1250,
+      "y": 660,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_TX",
+      "net": "CHG_TX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 1250,
+          "y": 660
+        }
+      ]
+    },
+    {
+      "x": 1210,
+      "y": 670,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_RX",
+      "net": "CHG_RX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 1210,
+          "y": 670
+        }
+      ]
+    },
+    {
+      "x": 830,
+      "y": 550,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "I2C_SCL",
+      "net": "I2C_SCL",
+      "pins": [
+        {
+          "n": "1",
+          "x": 830,
+          "y": 550
+        }
+      ]
+    },
+    {
+      "x": 940,
+      "y": 455,
+      "rot": 180,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "I2C_SDA",
+      "net": "I2C_SDA",
+      "pins": [
+        {
+          "n": "1",
+          "x": 940,
+          "y": 455
+        }
+      ]
+    },
+    {
+      "x": -125,
+      "y": 520,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_TX",
+      "net": "BMS_TX",
+      "pins": [
+        {
+          "n": "1",
+          "x": -125,
+          "y": 520
+        }
+      ]
+    },
+    {
+      "x": -105,
+      "y": 580,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_RX",
+      "net": "BMS_RX",
+      "pins": [
+        {
+          "n": "1",
+          "x": -105,
+          "y": 580
+        }
+      ]
+    },
+    {
+      "x": 220,
+      "y": 445,
+      "rot": 180,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_TX",
+      "net": "CHG_TX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 220,
+          "y": 445
+        }
+      ]
+    },
+    {
+      "x": 245,
+      "y": 545,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_RX",
+      "net": "CHG_RX",
+      "pins": [
+        {
+          "n": "1",
+          "x": 245,
+          "y": 545
+        }
+      ]
+    },
+    {
+      "x": 75,
+      "y": 580,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_A",
+      "net": "BMS_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": 75,
+          "y": 580
+        }
+      ]
+    },
+    {
+      "x": 110,
+      "y": 540,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_B",
+      "net": "BMS_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": 110,
+          "y": 540
+        }
+      ]
+    },
+    {
+      "x": 405,
+      "y": 455,
+      "rot": 180,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_A",
+      "net": "CHG_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": 404.99999999999994,
+          "y": 455.00000000000006
+        }
+      ]
+    },
+    {
+      "x": 400,
+      "y": 540,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_B",
+      "net": "CHG_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": 400,
+          "y": 540
+        }
+      ]
+    },
+    {
+      "x": 205,
+      "y": 735,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_A",
+      "net": "BMS_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": 205,
+          "y": 735
+        }
+      ]
+    },
+    {
+      "x": 270,
+      "y": 640,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_B",
+      "net": "BMS_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": 270,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "x": 365,
+      "y": 735,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_A",
+      "net": "CHG_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": 365,
+          "y": 735
+        }
+      ]
+    },
+    {
+      "x": 435,
+      "y": 640,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_B",
+      "net": "CHG_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": 435,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "x": -100,
+      "y": 275,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_A",
+      "net": "BMS_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": -100,
+          "y": 275
+        }
+      ]
+    },
+    {
+      "x": -130,
+      "y": 220,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "BMS_B",
+      "net": "BMS_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": -130,
+          "y": 220
+        }
+      ]
+    },
+    {
+      "x": 30,
+      "y": 275,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_A",
+      "net": "CHG_A",
+      "pins": [
+        {
+          "n": "1",
+          "x": 30,
+          "y": 275
+        }
+      ]
+    },
+    {
+      "x": 25,
+      "y": 215,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "CHG_B",
+      "net": "CHG_B",
+      "pins": [
+        {
+          "n": "1",
+          "x": 25,
+          "y": 215
+        }
+      ]
+    }
+  ],
+  "artifacts": [],
+  "operation_id": "mutation:75f1e6ed"
+}

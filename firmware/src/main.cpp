@@ -1,15 +1,13 @@
 // P10-A 投料车控制器固件入口
-// 任务划分：controlTask（20 Hz，核心 1）负责 IO/称重/安全/投料；commTask（核心 0）负责网络/HMI/日志。
+// 任务划分：controlTask（20 Hz，核心 1）负责 IO/安全/投料；commTask（核心 0）负责网络/HMI/日志。
 #include <Arduino.h>
 
-#include "ads1256.h"
 #include "board_io.h"
 #include "config.h"
 #include "feeding.h"
 #include "hmi.h"
 #include "net.h"
 #include "safety.h"
-#include "scale.h"
 #include "sc16is752.h"
 #include "sd_log.h"
 #include "state.h"
@@ -30,7 +28,6 @@ volatile bool g_wdtLevel = false;
 uint32_t g_lastKick = 0;
 uint32_t g_lastLog = 0;
 uint32_t g_lastTelemetry = 0;
-uint32_t g_lastBus = 0;
 uint32_t g_driveCmdMs = 0;
 bool g_driveActive = false;
 
@@ -82,12 +79,19 @@ void applyRemote(const RemoteCmd& c, uint32_t now) {
 
     case CmdType::FEED:
       if (c.station >= 0) {
-        Recipe r = g_feeding.recipe(uint8_t(c.station));
-        if (c.rough > 0) r.roughKg = c.rough;
-        if (c.fine > 0) r.fineKg = c.fine;
-        g_feeding.setRecipe(uint8_t(c.station), r);
-        g_net.publishEvent("info", g_feeding.startStation(uint8_t(c.station)) ? "feed start"
-                                                                           : "feed reject");
+        const uint8_t st = uint8_t(c.station);
+        if (st >= cfg::MAX_STATIONS) break;
+        Recipe r = g_feeding.recipe(st);
+        if (c.roughS > 0.0f) {
+          const uint32_t ms = uint32_t(c.roughS * 1000.0f + 0.5f);
+          r.roughMs = ms > cfg::MAX_FEED_MS ? cfg::MAX_FEED_MS : ms;
+        }
+        if (c.fineS > 0.0f) {
+          const uint32_t ms = uint32_t(c.fineS * 1000.0f + 0.5f);
+          r.fineMs = ms > cfg::MAX_FEED_MS ? cfg::MAX_FEED_MS : ms;
+        }
+        g_feeding.setRecipe(st, r);
+        g_net.publishEvent("info", g_feeding.startStation(st) ? "feed start" : "feed reject");
       }
       break;
 
@@ -108,15 +112,6 @@ void applyRemote(const RemoteCmd& c, uint32_t now) {
       break;
     case CmdType::MANUAL:
       g_state.mode = c.on ? 1 : 0;
-      break;
-    case CmdType::CAL_TARE:
-      g_scaleRough.tare();
-      g_scaleFine.tare();
-      g_net.publishEvent("info", "tare done");
-      break;
-    case CmdType::CAL_SPAN:
-      if (c.spanKg > 0) g_scaleRough.calibrate(c.spanKg);
-      g_net.publishEvent("info", "cal span done");
       break;
     default:
       break;
@@ -143,23 +138,11 @@ void handleHmi(uint32_t now) {
 
 void controlTask(void*) {
   uint32_t last = millis();
-  uint8_t scaleToggle = 0;
   for (;;) {
     const uint32_t now = millis();
 
     g_io.update(now);
     g_safety.update(now);
-
-    // 两个称重通道交替采样（各约 10 Hz）
-    if (scaleToggle == 0) g_scaleRough.update(); else g_scaleFine.update();
-    scaleToggle ^= 1;
-
-    // 母线检测每 2 s（会占用 ADC，放在控制任务内避免 SPI 竞争）
-    if (now - g_lastBus > 2000) {
-      g_lastBus = now;
-      g_state.bus24V = g_scaleRough.readBusVoltage(cfg::ADS_MUX_24V, cfg::DIV_24V);
-      g_state.bus48V = g_scaleRough.readBusVoltage(cfg::ADS_MUX_48V, cfg::DIV_48V);
-    }
 
     // 远程指令
     RemoteCmd c;
@@ -171,9 +154,6 @@ void controlTask(void*) {
     g_feeding.update(now);
 
     // 状态快照
-    g_state.roughKg = g_scaleRough.kg();
-    g_state.fineKg = g_scaleFine.kg();
-    g_state.weightStable = g_scaleRough.stable() && g_scaleFine.stable();
     g_state.estopOk = g_io.estopOk();
     g_state.bumpOk = g_io.bumpOk();
     g_state.docked = g_io.docked();
@@ -230,12 +210,12 @@ void commTask(void*) {
       g_log.logState(g_state);
     }
 
-    // 本地屏：重量与状态
+    // 本地屏：上料时长目标（复用原 n_rough/n_fine，单位 0.1 s）与状态
     static uint32_t lastHmi = 0;
     if (now - lastHmi > 500) {
       lastHmi = now;
-      g_hmi.setValue("n_rough", int32_t(g_state.roughKg * 10));
-      g_hmi.setValue("n_fine", int32_t(g_state.fineKg * 10));
+      g_hmi.setValue("n_rough", int32_t(g_state.targetRoughMs / 100));
+      g_hmi.setValue("n_fine", int32_t(g_state.targetFineMs / 100));
       g_hmi.setText("t_state", g_feeding.stateName());
       g_hmi.setValue("n_fault", int32_t(g_state.faults));
     }
@@ -253,10 +233,6 @@ void setup() {
 
   g_io.begin();
   g_safety.begin(&g_io);
-
-  if (!g_ads.begin()) Serial.println("[ads] not found");
-  g_scaleRough.begin();
-  g_scaleFine.begin();
 
   g_vfd.begin();
   g_sc16.begin();

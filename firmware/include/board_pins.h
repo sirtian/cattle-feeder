@@ -21,9 +21,7 @@ constexpr int ADC_DOOR_CURR_R    = 2;   // GPIO2
 // ---- 外部看门狗喂狗 ----
 constexpr int WDT_KICK           = 8;   // GPIO8
 
-// ---- ADS1256 / SD 共用 SPI2 ----
-constexpr int ADS_DRDY           = 9;   // GPIO9  ADS_DRDY
-constexpr int ADS_CS             = 10;  // GPIO10 SPI_CS_ADC
+// ---- SD 卡 SPI2（GPIO9/10 原 ADS1256 控制脚已随称重模块移除，保留未用） ----
 constexpr int SPI_MOSI           = 11;  // GPIO11
 constexpr int SPI_SCK            = 12;  // GPIO12
 constexpr int SPI_MISO           = 13;  // GPIO13

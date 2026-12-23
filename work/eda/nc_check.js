@@ -1,10 +1,11 @@
 const comps = await eda.sch_PrimitiveComponent.getAll();
+const u1 = comps.find(c => c.getState_Designator() === 'U1');
+const pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(u1.getState_PrimitiveId());
 const out = [];
-for (const c of comps) {
-  const d = c.getState_Designator();
-  if (!d) continue;
-  const ps = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(c.getState_PrimitiveId());
-  const nc = ps.filter(p => p.getState_NoConnected && p.getState_NoConnected()).map(p => String(p.getState_PinNumber()));
-  if (nc.length) out.push({ d, nc });
+for (const p of pins) {
+  let n = null, nc = null;
+  try { n = p.getState_PinNumber(); } catch(e) {}
+  try { nc = p.getState_NoConnected(); } catch(e) { nc = 'ERR:' + String(e).slice(0,40); }
+  out.push({ n, nc });
 }
 return out;

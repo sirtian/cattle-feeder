@@ -48,8 +48,8 @@ bool SdLog::openDay() {
   file_ = SD.open(path, FILE_APPEND);
   if (!file_) { ok_ = false; return false; }
   if (isNew) {
-    file_.println("time,event,mode,station,state,rough_kg,fine_kg,rough_done,fine_done,"
-                  "bus24,bus48,faults,drive_l,drive_r");
+    file_.println("time,event,mode,station,state,target_rough_s,target_fine_s,"
+                  "done_rough_s,done_fine_s,faults,drive_l,drive_r");
   }
   return true;
 }
@@ -69,10 +69,10 @@ void SdLog::logState(const SysState& st) {
   char ts[24];
   nowString(ts, sizeof(ts));
   char line[200];
-  snprintf(line, sizeof(line), "%s,state,%u,%u,%u,%.1f,%.1f,%.1f,%.1f,%.1f,%.1f,0x%08lX,%.0f,%.0f",
-           ts, st.mode, st.station, st.feedState, st.roughKg, st.fineKg, st.doneRoughKg,
-           st.doneFineKg, st.bus24V, st.bus48V, (unsigned long)st.faults, st.driveLeftPct,
-           st.driveRightPct);
+  snprintf(line, sizeof(line), "%s,state,%u,%u,%u,%.1f,%.1f,%.1f,%.1f,0x%08lX,%.0f,%.0f",
+           ts, st.mode, st.station, st.feedState, st.targetRoughMs / 1000.0f,
+           st.targetFineMs / 1000.0f, st.doneRoughMs / 1000.0f, st.doneFineMs / 1000.0f,
+           (unsigned long)st.faults, st.driveLeftPct, st.driveRightPct);
   writeLine(line);
 }
 
@@ -85,12 +85,13 @@ void SdLog::logEvent(const char* event) {
   writeLine(line);
 }
 
-void SdLog::logFeed(uint8_t station, float rough, float fine, const char* result) {
+void SdLog::logFeed(uint8_t station, uint32_t roughMs, uint32_t fineMs, const char* result) {
   if (!ok_) return;
   char ts[24];
   nowString(ts, sizeof(ts));
   char line[140];
-  snprintf(line, sizeof(line), "%s,feed,%u,%.2f,%.2f,%s", ts, station, rough, fine, result);
+  snprintf(line, sizeof(line), "%s,feed,%u,%.1f,%.1f,%s", ts, station, roughMs / 1000.0f,
+           fineMs / 1000.0f, result);
   writeLine(line);
 }
 

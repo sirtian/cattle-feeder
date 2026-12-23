@@ -113,16 +113,14 @@ void Net::mqttCallback(char* topic, uint8_t* payload, unsigned int len) {
   } else if (strcmp(cmd, "feed") == 0) {
     c.type = CmdType::FEED;
     c.station = doc["station"] | -1;
-    c.rough = doc["rough"] | -1.0f;
-    c.fine = doc["fine"] | -1.0f;
+    c.roughS = doc["rough_s"] | -1.0f;
+    c.fineS = doc["fine_s"] | -1.0f;
   } else if (strcmp(cmd, "enable") == 0) { c.type = CmdType::ENABLE; c.on = doc["on"] | false; }
   else if (strcmp(cmd, "chain") == 0) { c.type = CmdType::CHAIN; c.on = doc["on"] | false; }
   else if (strcmp(cmd, "side") == 0) { c.type = CmdType::SIDE; c.on = doc["on"] | false; }
   else if (strcmp(cmd, "auger") == 0) { c.type = CmdType::AUGER; c.on = doc["on"] | false; }
   else if (strcmp(cmd, "brake") == 0) { c.type = CmdType::BRAKE; c.on = doc["on"] | false; }
   else if (strcmp(cmd, "manual") == 0) { c.type = CmdType::MANUAL; c.on = doc["on"] | false; }
-  else if (strcmp(cmd, "tare") == 0) { c.type = CmdType::CAL_TARE; }
-  else if (strcmp(cmd, "cal_span") == 0) { c.type = CmdType::CAL_SPAN; c.spanKg = doc["kg"] | 0.0f; }
   else return;
 
   c.rxMs = millis();
@@ -140,12 +138,10 @@ void Net::publishState(const SysState& st, const char* feedState) {
   doc["mode"] = st.mode;
   doc["station"] = st.station;
   doc["feed"] = feedState;
-  doc["rough"] = st.roughKg;
-  doc["fine"] = st.fineKg;
-  doc["targetR"] = st.targetRoughKg;
-  doc["targetF"] = st.targetFineKg;
-  doc["bus24"] = st.bus24V;
-  doc["bus48"] = st.bus48V;
+  doc["rough_s"] = st.targetRoughMs / 1000.0f;
+  doc["fine_s"] = st.targetFineMs / 1000.0f;
+  doc["done_rough_s"] = st.doneRoughMs / 1000.0f;
+  doc["done_fine_s"] = st.doneFineMs / 1000.0f;
   doc["faults"] = st.faults;
   doc["latched"] = st.latched;
   doc["driveL"] = st.driveLeftPct;

@@ -1,0 +1,402 @@
+{
+  "checkpoint": "f5184a5d-2d82-41e3-a7c5-94a84751b270",
+  "result": {
+    "count": 31,
+    "out": [
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "1817e788e2f140af",
+            "sheet": "5ca3525e62395e65",
+            "name": "C46"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "9e88447e96dc471f",
+            "sheet": "5ca3525e62395e65",
+            "name": "3V3"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "ae58c8cb2408483b",
+            "sheet": "5ca3525e62395e65",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "5cad68d3337a4703",
+            "sheet": "5ca3525e62395e65",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "e7093cb2a0994290",
+            "sheet": "5ca3525e62395e65",
+            "name": "3V3"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "2b3f6b24425e430e",
+            "sheet": "0b7398590d9c2a5f",
+            "name": "RST_ADC"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "ONENETNAME",
+        "msg": null,
+        "prims": [
+          {
+            "id": "3d92cec2a0a14ee9",
+            "sheet": "8fcdfd29943caadc",
+            "name": "$1N61"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "ONENETNAME",
+        "msg": null,
+        "prims": [
+          {
+            "id": "d1ae9ac6eaa812b5",
+            "sheet": "8fcdfd29943caadc",
+            "name": "$1N71"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "59d8da83ed540bf3",
+            "sheet": "759872967aa3b5cb",
+            "name": "U41"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "bd53416a0fa9c162",
+            "sheet": "759872967aa3b5cb",
+            "name": "J40"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "1f339e75bfd5495e",
+            "sheet": "759872967aa3b5cb",
+            "name": "3V3"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "b63e15a9eb9a46db",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "1e6fbc5e09da4e09",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "dfde7d7578b64608",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "d877a139d23d4efd",
+            "sheet": "759872967aa3b5cb",
+            "name": "CHG_TX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "a50dd348950c42ab",
+            "sheet": "759872967aa3b5cb",
+            "name": "CHG_RX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "8068527695944139",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_TX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "21fa5552da134e42",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_RX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "5cc8d6cdde3f4da5",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_A"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "2c82b7f3658c456e",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_B"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "1dc1b633546149d2",
+            "sheet": "759872967aa3b5cb",
+            "name": "3V3"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "ad42cc6e5f884c26",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "4f7d83bb212b48ee",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "ec3293e4b6914afd",
+            "sheet": "759872967aa3b5cb",
+            "name": "GND"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "dcd6c35ed021441c",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_RX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "40d3e99348634b71",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_TX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "041433dab78a4703",
+            "sheet": "759872967aa3b5cb",
+            "name": "CHG_RX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "51c1ed9f80fd413d",
+            "sheet": "759872967aa3b5cb",
+            "name": "CHG_TX"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "cc15c7ed91294105",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_A"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "OBJECTOUTSIDESHEET",
+        "msg": null,
+        "prims": [
+          {
+            "id": "204ffee38061465c",
+            "sheet": "759872967aa3b5cb",
+            "name": "BMS_B"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "msg": null,
+        "prims": [
+          {
+            "id": "7c75f02e8df14e62-e5",
+            "sheet": "d33561cad714358c",
+            "name": "1"
+          },
+          {
+            "id": "7c75f02e8df14e62-e13",
+            "sheet": "d33561cad714358c",
+            "name": "3"
+          },
+          {
+            "id": "7c75f02e8df14e62-e21",
+            "sheet": "d33561cad714358c",
+            "name": "5"
+          },
+          {
+            "id": "7c75f02e8df14e62-e29",
+            "sheet": "d33561cad714358c",
+            "name": "7"
+          },
+          {
+            "id": "7c75f02e8df14e62-e33",
+            "sheet": "d33561cad714358c",
+            "name": "8"
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": [],
+  "operation_id": "mutation:97804223"
+}

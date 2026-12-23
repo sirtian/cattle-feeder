@@ -1,0 +1,501 @@
+{
+  "components": [
+    {
+      "designator": "J1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_IN"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "KF301-5.0-2P",
+      "part_uuid": "41ddecaaf01b4c1aa92ec4bfe22149b7",
+      "footprint_name": "CONN-TH_P5.00_KF301-5.0-2P"
+    },
+    {
+      "designator": "J2",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "48V_IN"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "KF301-5.0-2P",
+      "part_uuid": "41ddecaaf01b4c1aa92ec4bfe22149b7",
+      "footprint_name": "CONN-TH_P5.00_KF301-5.0-2P"
+    },
+    {
+      "designator": "F1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_IN"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "24V_F"
+        }
+      ],
+      "value": "0466005.NRHF",
+      "part_uuid": "a306e89c5184419fa40510f6e4c41ef3",
+      "footprint_name": "F1206"
+    },
+    {
+      "designator": "D1",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "A",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "C",
+          "signal_name": "24V_F"
+        }
+      ],
+      "value": "SMBJ33A",
+      "part_uuid": "590adfde073642e28b76da2960491d44",
+      "footprint_name": "SMB_L4.6-W3.6-LS5.3-RD"
+    },
+    {
+      "designator": "D2",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "K",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "1",
+          "name": "A",
+          "signal_name": "24V_F"
+        }
+      ],
+      "value": "SS54",
+      "part_uuid": "9c61e9fbc213412a99eb76700a553e19",
+      "footprint_name": "SMA_L4.3-W2.6-LS5.0-FD"
+    },
+    {
+      "designator": "D3",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "K",
+          "signal_name": "SW"
+        },
+        {
+          "pin_number": "1",
+          "name": "A",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "SS54",
+      "part_uuid": "9c61e9fbc213412a99eb76700a553e19",
+      "footprint_name": "SMA_L4.3-W2.6-LS5.0-FD"
+    },
+    {
+      "designator": "C1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "100uF",
+      "part_uuid": "395bf3c262db4d0680bb53c7c056e5d4",
+      "footprint_name": "CAP-SMD_BD8.0-L8.3-W8.3-LS9.1-FD"
+    },
+    {
+      "designator": "C2",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8975ca809f0a4ae28e823144c6e9c898",
+      "footprint_name": "CAP-SMD_BD6.3-L6.6-W6.6-FD"
+    },
+    {
+      "designator": "U1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "GND",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "2",
+          "name": "FB",
+          "signal_name": "FB"
+        },
+        {
+          "pin_number": "3",
+          "name": "SW",
+          "signal_name": "SW"
+        },
+        {
+          "pin_number": "4",
+          "name": "VC",
+          "signal_name": "VC"
+        },
+        {
+          "pin_number": "5",
+          "name": "VIN",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "6",
+          "name": "SW",
+          "signal_name": "SW"
+        }
+      ],
+      "value": "XL4015E1",
+      "part_uuid": "7ce14dedaccf48c8820433edea896976",
+      "footprint_name": "TO-263-5_L10.2-W8.9-P1.70-TL"
+    },
+    {
+      "designator": "C3",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        }
+      ],
+      "value": "47uF",
+      "part_uuid": "d223f2ac21d6493984e07f58fab8b979",
+      "footprint_name": "CAP-SMD_BD5.0-L5.3-W5.3-FD"
+    },
+    {
+      "designator": "C4",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint_name": "C0805"
+    },
+    {
+      "designator": "C5",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint_name": "C0805"
+    },
+    {
+      "designator": "C6",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "3V3"
+        }
+      ],
+      "value": "10uF",
+      "part_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint_name": "C0805"
+    },
+    {
+      "designator": "R1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "FB"
+        }
+      ],
+      "value": "30kΩ",
+      "part_uuid": "9a675f8bd80247aa9efb64e703d61a4b",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R2",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "FB"
+        }
+      ],
+      "value": "10kΩ",
+      "part_uuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "U2",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "GND",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "2",
+          "name": "VOUT",
+          "signal_name": "3V3"
+        },
+        {
+          "pin_number": "3",
+          "name": "VIN",
+          "signal_name": "5V"
+        },
+        {
+          "pin_number": "4",
+          "name": "VOUT",
+          "signal_name": "3V3"
+        }
+      ],
+      "value": "AMS1117-3.3",
+      "part_uuid": "9f9c6cb41c7449fd8acf96aceed2661a",
+      "footprint_name": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR"
+    },
+    {
+      "designator": "D4",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "K",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "2",
+          "name": "A",
+          "signal_name": "$1N66"
+        }
+      ],
+      "value": "LTST-C170EKT",
+      "part_uuid": "631ea49b49b24e0990e2be4d7ce9bccb",
+      "footprint_name": "LED0805-RD_RED"
+    },
+    {
+      "designator": "R3",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "$1N66"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "3V3"
+        }
+      ],
+      "value": "1kΩ",
+      "part_uuid": "65abbad5fa864933b552e0f016ece0db",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R4",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "24V_SENSE"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_P"
+        }
+      ],
+      "value": "100kΩ",
+      "part_uuid": "acc294b6661948399f609b41c77ed19f",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R6",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "48V_SENSE"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "48V_IN"
+        }
+      ],
+      "value": "100kΩ",
+      "part_uuid": "acc294b6661948399f609b41c77ed19f",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "R5",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_SENSE"
+        }
+      ],
+      "value": "15kΩ",
+      "part_uuid": "6d104587f1cd4b509c6a5fb272570507",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "C7",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "24V_SENSE"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "C8",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "48V_SENSE"
+        }
+      ],
+      "value": "100nF",
+      "part_uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+      "footprint_name": "C0402"
+    },
+    {
+      "designator": "R7",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "GND"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "48V_SENSE"
+        }
+      ],
+      "value": "6.8kΩ",
+      "part_uuid": "0a2f9f81f7e94abc88226c54e4d771cd",
+      "footprint_name": "R0402"
+    },
+    {
+      "designator": "L1",
+      "pins": [
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "SW"
+        },
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "5V"
+        }
+      ],
+      "value": "功率电感(贴片),CKST0502-10uH/M,10uH,±20%,3A,封装5.7mm*5.1mm*2.0mm,岑科,RoHS",
+      "part_uuid": "70064afff7a24b0ca09f576b54ed848e"
+    },
+    {
+      "designator": "C102",
+      "pins": [
+        {
+          "pin_number": "2",
+          "name": "2",
+          "signal_name": "24V_P"
+        },
+        {
+          "pin_number": "1",
+          "name": "1",
+          "signal_name": "VC"
+        }
+      ],
+      "value": "1uF",
+      "part_uuid": "af2e25dc8e174a11bab66129be592f4d",
+      "footprint_name": "C0603"
+    }
+  ]
+}

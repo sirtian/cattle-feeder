@@ -1,0 +1,10 @@
+const comps = await eda.sch_PrimitiveComponent.getAll();
+const u1 = comps.find(c => c.getState_Designator() === 'U1');
+const pins = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(u1.getState_PrimitiveId());
+const p4 = pins.find(p => String(p.getState_PinNumber()) === '4');
+const before = p4.getState_NoConnected();
+p4.setState_NoConnected(false);
+await p4.done();
+const pins2 = await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(u1.getState_PrimitiveId());
+const p4b = pins2.find(p => String(p.getState_PinNumber()) === '4');
+return { before, after: p4b.getState_NoConnected() };

@@ -1,0 +1,513 @@
+{
+  "checkpoint": "352d4054-f71e-4df1-84a8-bc6cd30c6b6b",
+  "result": [
+    {
+      "x": 945,
+      "y": 530,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "24V_IN",
+      "net": "24V_IN",
+      "pins": [
+        {
+          "n": "1",
+          "x": 945,
+          "y": 530
+        }
+      ]
+    },
+    {
+      "x": 885,
+      "y": 415,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "24V_F",
+      "net": "24V_F",
+      "pins": [
+        {
+          "n": "1",
+          "x": 885,
+          "y": 415
+        }
+      ]
+    },
+    {
+      "x": 830,
+      "y": 850,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 830,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "x": 1110,
+      "y": 860,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "3V3",
+      "net": "3V3",
+      "pins": [
+        {
+          "n": "1",
+          "x": 1110,
+          "y": 860
+        }
+      ]
+    },
+    {
+      "x": 560,
+      "y": 865,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "48V_IN",
+      "net": "48V_IN",
+      "pins": [
+        {
+          "n": "1",
+          "x": 560,
+          "y": 865
+        }
+      ]
+    },
+    {
+      "x": 360,
+      "y": 775,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "24V_SENSE",
+      "net": "24V_SENSE",
+      "pins": [
+        {
+          "n": "1",
+          "x": 360,
+          "y": 775
+        }
+      ]
+    },
+    {
+      "x": 495,
+      "y": 775,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "48V_SENSE",
+      "net": "48V_SENSE",
+      "pins": [
+        {
+          "n": "1",
+          "x": 495,
+          "y": 775
+        }
+      ]
+    },
+    {
+      "x": 495,
+      "y": 490,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "5V",
+      "net": "5V",
+      "pins": [
+        {
+          "n": "1",
+          "x": 495,
+          "y": 490
+        }
+      ]
+    },
+    {
+      "x": 310,
+      "y": 865,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "24V_P",
+      "net": "24V_P",
+      "pins": [
+        {
+          "n": "1",
+          "x": 310,
+          "y": 865
+        }
+      ]
+    },
+    {
+      "x": 435,
+      "y": 865,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "48V_IN",
+      "net": "48V_IN",
+      "pins": [
+        {
+          "n": "1",
+          "x": 435,
+          "y": 865
+        }
+      ]
+    },
+    {
+      "x": 315,
+      "y": 520,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Power-5V",
+      "name": "5V",
+      "net": "5V",
+      "pins": [
+        {
+          "n": "1",
+          "x": 315,
+          "y": 520
+        }
+      ]
+    },
+    {
+      "x": 985,
+      "y": 455,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 985,
+          "y": 455
+        }
+      ]
+    },
+    {
+      "x": 945,
+      "y": 270,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 945,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "x": 405,
+      "y": 280,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 405,
+          "y": 280
+        }
+      ]
+    },
+    {
+      "x": 745,
+      "y": 775,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 745,
+          "y": 775
+        }
+      ]
+    },
+    {
+      "x": 860,
+      "y": 655,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 860,
+          "y": 655
+        }
+      ]
+    },
+    {
+      "x": 805,
+      "y": 690,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 805,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "x": 1110,
+      "y": 655,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 1110,
+          "y": 655
+        }
+      ]
+    },
+    {
+      "x": 360,
+      "y": 645,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 360,
+          "y": 645
+        }
+      ]
+    },
+    {
+      "x": 565,
+      "y": 785,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 565,
+          "y": 785
+        }
+      ]
+    },
+    {
+      "x": 495,
+      "y": 645,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 495,
+          "y": 645
+        }
+      ]
+    },
+    {
+      "x": 495,
+      "y": 270,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 495,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "x": 310,
+      "y": 645,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 310,
+          "y": 645
+        }
+      ]
+    },
+    {
+      "x": 435,
+      "y": 645,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 435,
+          "y": 645
+        }
+      ]
+    },
+    {
+      "x": 750,
+      "y": 300,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 750,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "x": 570,
+      "y": 340,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 570,
+          "y": 340
+        }
+      ]
+    },
+    {
+      "x": 315,
+      "y": 300,
+      "rot": 0,
+      "type": "netflag",
+      "comp": "Ground-GND",
+      "name": "GND",
+      "net": "GND",
+      "pins": [
+        {
+          "n": "1",
+          "x": 315,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "x": 770,
+      "y": 490,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "24V_P",
+      "net": "24V_P",
+      "pins": [
+        {
+          "n": "1",
+          "x": 770,
+          "y": 490
+        }
+      ]
+    },
+    {
+      "x": 460,
+      "y": 535,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "24V_P",
+      "net": "24V_P",
+      "pins": [
+        {
+          "n": "1",
+          "x": 460,
+          "y": 535
+        }
+      ]
+    },
+    {
+      "x": 595,
+      "y": 490,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "5V",
+      "net": "5V",
+      "pins": [
+        {
+          "n": "1",
+          "x": 595,
+          "y": 490
+        }
+      ]
+    },
+    {
+      "x": 860,
+      "y": 865,
+      "rot": 0,
+      "type": "netport",
+      "comp": "Netport-BI",
+      "name": "5V",
+      "net": "5V",
+      "pins": [
+        {
+          "n": "1",
+          "x": 860,
+          "y": 865
+        }
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rot": 0,
+      "type": "sheet",
+      "comp": "Drawing-Symbol_A3",
+      "name": "",
+      "net": "",
+      "pins": []
+    }
+  ],
+  "artifacts": [],
+  "operation_id": "mutation:195ccd35"
+}

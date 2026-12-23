@@ -1,0 +1,34 @@
+{
+  "checkpoint": "769cf3c4-8b51-4343-8f15-a6081551474e",
+  "result": {
+    "count": 2,
+    "out": [
+      {
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "msg": null,
+        "prims": [
+          {
+            "id": "c8c91b06de494089",
+            "sheet": "6c97c0447957829f",
+            "name": "3V3"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "NETOBJECTONGRID",
+        "msg": null,
+        "prims": [
+          {
+            "id": "f65706be0b5e4f4e",
+            "sheet": "6c97c0447957829f",
+            "name": "3V3"
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": [],
+  "operation_id": "mutation:f35c4564"
+}

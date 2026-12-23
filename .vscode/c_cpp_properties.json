@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "name": "P10-A Firmware (PlatformIO)",
+      "includePath": [
+        "${workspaceFolder}/firmware/src",
+        "${workspaceFolder}/firmware/include",
+        "${workspaceFolder}/firmware/.pio/libdeps/esp32s3",
+        "C:/Users/Administrator/.platformio/packages/framework-arduinoespressif32@3.20016.0/cores/esp32",
+        "C:/Users/Administrator/.platformio/packages/framework-arduinoespressif32@3.20016.0/variants/esp32s3",
+        "C:/Users/Administrator/.platformio/packages/framework-arduinoespressif32@3.20016.0/libraries/*",
+        "C:/Users/Administrator/.platformio/packages/framework-arduinoespressif32@3.20016.0/tools/sdk/esp32s3/include"
+      ],
+      "cStandard": "c11",
+      "cppStandard": "gnu++17",
+      "intelliSenseMode": "gcc-xtensa",
+      "compilerPath": "${env:USERPROFILE}/.platformio/packages/toolchain-xtensa-esp32s3/bin/xtensa-esp32s3-elf-g++.exe",
+      "compileCommands": "${workspaceFolder}/firmware/compile_commands.json"
+    }
+  ],
+  "version": 4
+}

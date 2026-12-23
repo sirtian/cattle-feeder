@@ -20,8 +20,6 @@ enum class CmdType : uint8_t {
   AUGER,
   BRAKE,
   MANUAL,
-  CAL_TARE,
-  CAL_SPAN,
 };
 
 struct RemoteCmd {
@@ -29,10 +27,9 @@ struct RemoteCmd {
   float l = 0.0f;
   float r = 0.0f;
   int station = -1;
-  float rough = -1.0f;
-  float fine = -1.0f;
+  float roughS = -1.0f;  // 粗料上料时长（秒）
+  float fineS = -1.0f;   // 精料上料时长（秒）
   bool on = false;
-  float spanKg = 0.0f;   // CAL_SPAN 用
   uint32_t rxMs = 0;
 };
 

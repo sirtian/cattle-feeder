@@ -1,0 +1,27 @@
+{
+  "components": [
+    {
+      "pins": [
+        {
+          "name": "2",
+          "pin_number": "2"
+        },
+        {
+          "name": "1",
+          "pin_number": "1"
+        }
+      ],
+      "price": 0,
+      "name": "CL10A105KB8NNNC",
+      "manufacturer": "Unknown",
+      "description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+      "part_uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+      "designatorPattern": "C?",
+      "footprintName": "c0603",
+      "preview_recommended": true,
+      "preview_image_path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\2\\easyeda-copilot-mcp\\component-previews\\40280b63-dd63-4ff9-a45a-67d02d545777.png"
+    }
+  ],
+  "bestComponent": null
+}

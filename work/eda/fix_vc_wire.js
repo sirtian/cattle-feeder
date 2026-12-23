@@ -1,0 +1,10 @@
+const ws = await eda.sch_PrimitiveWire.getAll();
+const w = ws.find(x => (x.getState_Net ? x.getState_Net() : '') === 'VC');
+if (!w) return { found: false };
+const before = w.getState_Line();
+w.reset();
+w.setState_Line([465,420,480,420, 480,420,480,510, 480,510,520,510]);
+await w.done();
+const ws2 = await eda.sch_PrimitiveWire.getAll();
+const w2 = ws2.find(x => x.getState_PrimitiveId() === w.getState_PrimitiveId());
+return { before, after: w2 ? w2.getState_Line() : null, net: w2 ? w2.getState_Net() : null };

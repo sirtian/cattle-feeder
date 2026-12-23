@@ -4,14 +4,11 @@
 #include <stdint.h>
 
 struct SysState {
-  // 称重
-  float roughKg = 0.0f;
-  float fineKg = 0.0f;
-  bool weightStable = false;
-
-  // 母线
-  float bus24V = 0.0f;
-  float bus48V = 0.0f;
+  // 投料时长（时间法，单位 ms；无称重模块）
+  uint32_t targetRoughMs = 0;
+  uint32_t targetFineMs = 0;
+  uint32_t doneRoughMs = 0;
+  uint32_t doneFineMs = 0;
 
   // 输入
   bool estopOk = false;
@@ -41,10 +38,6 @@ struct SysState {
   uint8_t mode = 0;           // 0=IDLE 1=MANUAL 2=FEED
   uint8_t station = 0;
   uint8_t feedState = 0;
-  float targetRoughKg = 0.0f;
-  float targetFineKg = 0.0f;
-  float doneRoughKg = 0.0f;
-  float doneFineKg = 0.0f;
 
   // 通信
   bool wifiOk = false;

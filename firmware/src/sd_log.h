@@ -13,7 +13,7 @@ class SdLog {
 
   void logState(const SysState& st);
   void logEvent(const char* event);
-  void logFeed(uint8_t station, float rough, float fine, const char* result);
+  void logFeed(uint8_t station, uint32_t roughMs, uint32_t fineMs, const char* result);
   void flush();
 
   uint32_t lines() const { return lines_; }

@@ -6,7 +6,7 @@
 namespace cfg {
 
 // ---- 版本 ----
-constexpr const char* FW_VERSION = "0.1.0";
+constexpr const char* FW_VERSION = "0.2.0";
 
 // ---- 控制周期 ----
 constexpr uint32_t CONTROL_HZ        = 20;                 // 主控制任务
@@ -15,33 +15,12 @@ constexpr uint32_t TELEMETRY_MS      = 1000;               // 遥测上报
 constexpr uint32_t LOG_MS            = 2000;               // 本地日志
 constexpr uint32_t WDT_KICK_MS       = 100;                // 硬件看门狗喂狗
 
-// ---- 称重 ----
-constexpr uint8_t  ADS_PGA            = 64;                // PGA=64，输入 ±VREF/64
-constexpr float    ADS_VREF           = 2.500f;            // REF5025
-// 满量程 ±VREF/PGA，24 位有符号：LSB = VREF/(2^23·PGA)
-constexpr float    ADS_LSB_VOLT      = ADS_VREF / (8388608.0f * ADS_PGA);
-constexpr uint8_t  ADS_DRATE          = 0x82;              // 100 SPS
-constexpr uint8_t  ADS_MUX_ROUGH      = 0x01;              // AIN0(+) / AIN1(-)
-constexpr uint8_t  ADS_MUX_FINE       = 0x23;              // AIN2(+) / AIN3(-)
-constexpr uint8_t  ADS_MUX_24V        = 0x48;              // AIN4(+) / AINCOM
-constexpr uint8_t  ADS_MUX_48V        = 0x58;              // AIN5(+) / AINCOM
-
-// 默认标定系数（kg/code）：capacity / (2^23 * PGA * 4e-3)
-// 4e-3 = 2 mV/V × 2（EXC = 2×VREF 的比率关系）
-constexpr float    ROUGH_KG_PER_CODE  = 450.0f / (8388608.0f * ADS_PGA * 0.004f);
-constexpr float    FINE_KG_PER_CODE   = 150.0f / (8388608.0f * ADS_PGA * 0.004f);
-constexpr float    WEIGHT_FILTER_ALPHA = 0.20f;            // EMA 系数
-constexpr uint8_t  WEIGHT_MEDIAN_N     = 5;                // 中值滤波点数
-constexpr float    WEIGHT_STABLE_KG    = 0.5f;             // 静止判据（kg）
-constexpr uint32_t WEIGHT_STABLE_MS    = 800;
-
-// 母线检测分压（S1：24V 15/115，48V 6.8/106.8）
-constexpr float    DIV_24V            = 115.0f / 15.0f;
-constexpr float    DIV_48V            = 106.8f / 6.8f;
+// ---- 投料时长控制（无称重：按运行时间粗略控制上料量） ----
+constexpr uint32_t DEFAULT_ROUGH_MS   = 6000;   // 粗料（链板+侧带）默认上料时长，现场按流量标定
+constexpr uint32_t DEFAULT_FINE_MS    = 6000;   // 精料（绞龙）默认上料时长，现场按流量标定
+constexpr uint32_t MAX_FEED_MS        = 60000;  // 单段上料时长上限（安全保护）
 
 // ---- 卸料控制 ----
-constexpr float    ROUGH_PRECHECK_KG  = 10.0f;   // 侧卸门提前关量（车体称重）
-constexpr float    FINE_PRECHECK_KG   = 1.5f;    // 精料绞龙提前停量
 constexpr uint32_t SIDE_CLEAN_MS      = 2500;    // 侧带清料
 constexpr uint32_t AUGER_CLEAN_MS     = 1500;
 constexpr uint32_t FEED_TIMEOUT_MS    = 180000;  // 单站投料超时
@@ -60,8 +39,6 @@ constexpr uint8_t  MAX_DRIVES         = 5;       // RS485 驱动器 1..5
 
 // ---- 站点 ----
 constexpr uint8_t  MAX_STATIONS       = 50;
-constexpr float    DEFAULT_ROUGH_KG   = 4.5f;    // 5 cm 秸秆 4–5 kg/头·日
-constexpr float    DEFAULT_FINE_KG    = 5.5f;    // 精料 5–6 kg/头·日
 constexpr uint8_t  MEALS_PER_DAY      = 2;       // 每日 2 顿（可配 3）
 
 // ---- 网络（部署时修改） ----

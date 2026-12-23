@@ -4,7 +4,7 @@
 
 ## 1. 作用
 
-系统主控：Wi-Fi 上云、远程驾驶/投喂状态机、DI/DO、RS485、ADS1256 称重、SD 日志、HMI 串口。
+系统主控：Wi-Fi 上云、远程驾驶/投喂状态机、DI/DO、RS485、SD 日志、HMI 串口（称重 ADC 已移除）。
 
 ## 2. 最小系统
 
@@ -22,8 +22,8 @@
 | HMI | HMI_TX / HMI_RX | 10 / 11 |
 | 看门狗喂狗 | WDT_KICK | 12 |
 | USB | USB_DM / USB_DP | 13 / 14 |
-| 中断 | MCP_INT / ADS_DRDY | 16 / 17 |
-| SPI（ADC/SD） | CS/MOSI/SCK/MISO | 18–21 |
+| 中断 | MCP_INT | 16 |
+| SPI（SD） | SPI_MOSI/SCK/MISO | 19–21 |
 | SD 片选 | SD_CS | 22 |
 | RS485 驱动器 | RS485_TX / RS485_RX | 24 / 25 |
 | I2C | I2C_SDA / I2C_SCL | 31 / 32 |
@@ -34,7 +34,7 @@
 
 | 位号 | 值 | 功能块 | 引脚→网络 |
 |---|---|---|---|
-| U1 | ESP32-S3-WROOM-1-N16R8 | MCU | 1→GND; 2→3V3; 3→EN; 4→DI1; 5→DI2; 6→DI3; 7→DI4; 8→DI5; 9→DI6; 10→HMI_TX; 11→HMI_RX; 12→WDT_KICK; 13→USB_DM; 14→USB_DP; 15→; 16→MCP_INT; 17→ADS_DRDY; 18→SPI_CS_ADC; 19→SPI_MOSI; 20→SPI_SCK; 21→SPI_MISO; 22→SD_CS; 23→; 24→RS485_TX; 25→RS485_RX; 26→; 27→BOOT; 28→; 29→; 30→; 31→I2C_SDA; 32→I2C_SCL; 33→; 34→; 35→; 36→UART0_RX; 37→UART0_TX; 38→GATE_CURR_L; 39→GATE_CURR_R; 40→GND; 41→GND |
+| U1 | ESP32-S3-WROOM-1-N16R8 | MCU | 1→GND; 2→3V3; 3→EN; 4→DI1; 5→DI2; 6→DI3; 7→DI4; 8→DI5; 9→DI6; 10→HMI_TX; 11→HMI_RX; 12→WDT_KICK; 13→USB_DM; 14→USB_DP; 15→; 16→MCP_INT; 17→; 18→; 19→SPI_MOSI; 20→SPI_SCK; 21→SPI_MISO; 22→SD_CS; 23→; 24→RS485_TX; 25→RS485_RX; 26→; 27→BOOT; 28→; 29→; 30→; 31→I2C_SDA; 32→I2C_SCL; 33→; 34→; 35→; 36→UART0_RX; 37→UART0_TX; 38→GATE_CURR_L; 39→GATE_CURR_R; 40→GND; 41→GND |
 | C1 | 10uF | Decoupling | 1→3V3; 2→GND |
 | C2 | 100nF | Decoupling | 1→3V3; 2→GND |
 | C3 | 100nF | Decoupling | 1→3V3; 2→GND |
@@ -54,3 +54,5 @@
 - 天线在模块端部，PCB 上该区域**禁止铺铜/走线**，并尽量靠板边。
 - `EN` 的 RC（10k+100nF）不可省，否则上电复位不可靠。
 - `GATE_CURR_L/R` 目前只引出到测试点/悬空，固件未使用；若要启用需补采样电路。
+
+> 2026-12-23：已删除 `ADS_DRDY`、`SPI_CS_ADC` 走线，U3 对应引脚（模块引脚 17/18）标记 No-Connect；SPI 总线保留给 SD 卡。

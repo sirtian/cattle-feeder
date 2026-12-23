@@ -7,7 +7,7 @@ class Sc16is752 {
  public:
   enum Channel : uint8_t { A = 0, B = 1 };
 
-  bool begin(uint8_t addr = 0x4D, uint32_t baud = 115200, uint32_t crystalHz = 14745600);
+  bool begin(uint8_t addr = 0x4D, uint32_t baud = 115200, uint32_t crystalHz = 1843200);
   bool present() const { return present_; }
 
   bool write(Channel ch, const uint8_t* data, size_t len);
